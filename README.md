@@ -10,7 +10,7 @@
 * **Thiago dos Reis Martins** - RA: 2420430
 * **Otavio Baccin Molossi** - RA: 2420246
 * **Julio Cezar Monteiro de Santana** - RA: 2420003
-* **OUTRO MANO QUE N SEI O NOME** - RA: 000000
+* **Caio Vitor Oliveira Gomides** - RA: 2320483
 
 ---
 
